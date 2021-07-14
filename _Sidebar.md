@@ -5,10 +5,10 @@
 
 ## 部署教程
 
-* [容器部署方式](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [常规部署方式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [CDN注意事项](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [Proxy Protocol支持](https://github.com/onevcat/Kingfisher/wiki/SwiftUI-Support)
+* [容器部署方式](https://github.com/dnomd343/echoIP/wiki/setup-docker)
+* [常规部署方式](https://github.com/dnomd343/echoIP/wiki/setup)
+* [CDN注意事项](https://github.com/dnomd343/echoIP/wiki/cdn)
+* [Proxy Protocol支持](https://github.com/dnomd343/echoIP/wiki/proxy-protocol)
 
 ## 开发相关
 
