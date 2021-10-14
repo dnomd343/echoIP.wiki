@@ -70,6 +70,15 @@ shell> sh qqwryUpdate.sh
 qqwry.dat update complete.
 ```
 
+如果服务器位于国外，则可能无法正常获取文件，此时必须借助socks链路访问国内网络
+
+```
+# 导入socks5接口，格式形如 127.0.0.1:1080
+shell> export SOCKS5_CN="···"
+shell> sh qqwryUpdate.sh
+···
+```
+
 开启数据解析服务
 
 ```
