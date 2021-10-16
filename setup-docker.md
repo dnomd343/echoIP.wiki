@@ -50,7 +50,7 @@ Docker version ···, build ···
 # 映射容器服务到宿主机1601端口，容器路径可替换为上述其他源
 # 如果服务器在境外，需要使用socks链路回国获取qqwry.dat文件
 # 此时需要加入 -e SOCKS5_CN="···" 指定socks5接口
-shell> docker run -d --name echoip -p 1601:1601 dnomd343/echoip
+shell> docker run -d --restart=always --name echoip -p 1601:1601 dnomd343/echoip
 # 查看容器状态
 shell> docker ps -a
 CONTAINER ID   IMAGE                    COMMAND           CREATED          STATUS        PORTS     NAMES
